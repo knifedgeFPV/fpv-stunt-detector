@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions, ideas and show-and-tell
+    url: https://github.com/knifedgefpv/fpv-stunt-detector/discussions
+    about: Not a bug? Ask a question, suggest a trick, or share your build in Discussions.

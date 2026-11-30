@@ -1,0 +1,41 @@
+name: Trick missed or misread
+description: A trick was not detected, or showed the wrong name
+labels: ["trick"]
+body:
+  - type: input
+    id: trick
+    attributes:
+      label: Which trick did you fly?
+      placeholder: e.g. MATTY FLIP
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What did the OSD show?
+      description: The wrong name, or nothing. How often does it happen?
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Betaflight version, flight controller, VTX / goggles
+      placeholder: e.g. Betaflight 2026.6.2, HDZero
+    validations:
+      required: true
+  - type: dropdown
+    id: file
+    attributes:
+      label: Which .uf2 file are you using?
+      options:
+        - stunt_detector_v1.0.uf2
+        - stunt_detector_v1.0_aux3_3pos.uf2
+        - stunt_detector_v1.0_aux3_2pos.uf2
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Serial log lines around the trick (optional but very helpful)
+      description: See the Troubleshooting section of the README for how to read the log.
+      render: text

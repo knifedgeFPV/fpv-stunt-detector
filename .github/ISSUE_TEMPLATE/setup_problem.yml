@@ -1,0 +1,26 @@
+name: Setup problem
+description: Nothing on the OSD, wrong text position, LED or wiring trouble
+labels: ["setup"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is happening?
+      description: What do you see on the OSD, and what is the LED doing?
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Betaflight version, flight controller, VTX / goggles
+    validations:
+      required: true
+  - type: input
+    id: uart
+    attributes:
+      label: Which UART did you wire, and is MSP on at 115200 for it?
+  - type: textarea
+    id: log
+    attributes:
+      label: Serial log (optional)
+      render: text
