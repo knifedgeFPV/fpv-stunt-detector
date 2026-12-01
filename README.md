@@ -1,6 +1,6 @@
 # FPV Stunt Detector
 
-Names 30 freestyle tricks on your Betaflight OSD the moment you land them. A tiny RP2040-Zero on one spare UART, four wires. Works with HDZero digital and analog.
+Names 30 freestyle tricks on your Betaflight OSD the moment you land them. A tiny RP2040-Zero on one spare UART, four wires. Works with HDZero digital and analog. Probably works with other digital systems too. 
 
 > **One power source at a time.** Never connect the quad's battery and the board's USB-C together.
 
